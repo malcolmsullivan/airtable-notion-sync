@@ -1,0 +1,21 @@
+{
+  "name": "airtable-notion-sync",
+  "version": "0.1.0",
+  "description": "Production-grade one-way sync of Airtable records into Notion: paged reads, idempotent upserts, 429-aware retry/backoff, and MAC-verified webhook updates.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "start": "tsx src/index.ts",
+    "webhook": "tsx src/webhook/start.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}
